@@ -1,0 +1,44 @@
+[
+  {
+    "cluster_id": 4,
+    "persona_name": "The Elite Whales",
+    "description": "Top revenue drivers. Huge spenders who buy frequently.",
+    "strategy": "Concierge Service (Do not disturb, Personal Account Manager)"
+  },
+  {
+    "cluster_id": 5,
+    "persona_name": "Luxury One-Timers",
+    "description": "High value, but very low frequency. One big purchase long ago.",
+    "strategy": "Upsell (Show expensive new arrivals)"
+  },
+  {
+    "cluster_id": 0,
+    "persona_name": "Recent Spenders",
+    "description": "Good spenders who bought very recently. High potential.",
+    "strategy": "Retention (Thank you discount to trigger 2nd buy)"
+  },
+  {
+    "cluster_id": 1,
+    "persona_name": "Browsing Hesitators",
+    "description": "High view counts and cart adds, but low conversion.",
+    "strategy": "Conversion (Retargeting with Free Shipping)"
+  },
+  {
+    "cluster_id": 3,
+    "persona_name": "Drifting Average",
+    "description": "Average value and frequency, but recency is slipping.",
+    "strategy": "Reactivation (Standard weekly newsletter)"
+  },
+  {
+    "cluster_id": 6,
+    "persona_name": "Thrifty Newbies",
+    "description": "Very recent buyers, but spent very little.",
+    "strategy": "Growth (Recommend higher margin accessories)"
+  },
+  {
+    "cluster_id": 2,
+    "persona_name": "Lost Cheap",
+    "description": "Lowest value, lowest frequency, oldest recency.",
+    "strategy": "Ignore (Do not waste ad budget)"
+  }
+]
